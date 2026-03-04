@@ -1,0 +1,350 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:05.65,0:00:07.69,Default,,0,0,0,,(Starfire)\N'Robin? Robin!'
+Dialogue: 0,0:00:07.89,0:00:10.17,Default,,0,0,0,,'Please, Robin, where are you?'
+Dialogue: 0,0:00:10.37,0:00:11.81,Default,,0,0,0,,(Raven)\N'Starfire, enough.'
+Dialogue: 0,0:00:12.09,0:00:14.61,Default,,0,0,0,,'You've been calling\Nfor 45 minutes.'
+Dialogue: 0,0:00:14.81,0:00:16.45,Default,,0,0,0,,(Starfire) 'Perhaps if I just\Ntry one more--'
+Dialogue: 0,0:00:16.65,0:00:17.77,Default,,0,0,0,,(Beast boy)\N'Come on, star.'
+Dialogue: 0,0:00:17.97,0:00:20.05,Default,,0,0,0,,'If he's gonna pick up\Nhe'd have done it by now.'
+Dialogue: 0,0:00:20.25,0:00:22.65,Default,,0,0,0,,'besides, you're kind\Nof giving me a headache.
+Dialogue: 0,0:00:22.85,0:00:24.57,Default,,0,0,0,,(Starfire)\N'But why does he not respond?'
+Dialogue: 0,0:00:24.77,0:00:26.13,Default,,0,0,0,,'Where could he be?'
+Dialogue: 0,0:00:26.33,0:00:28.41,Default,,0,0,0,,Robin and Cinderblock\Ndefinitely went a few rounds
+Dialogue: 0,0:00:28.61,0:00:31.65,Default,,0,0,0,,but I can't tell who won,\Nor where they went.
+Dialogue: 0,0:00:31.85,0:00:33.45,Default,,0,0,0,,(Raven)\N'No sign of him here, either.'
+Dialogue: 0,0:00:33.65,0:00:35.37,Default,,0,0,0,,His locator\Nis still offline.
+Dialogue: 0,0:00:35.65,0:00:37.25,Default,,0,0,0,,I've been monitoring\Nall the frequencies
+Dialogue: 0,0:00:37.45,0:00:39.05,Default,,0,0,0,,but he hasn't\Ncheckedin.
+Dialogue: 0,0:00:40.65,0:00:42.29,Default,,0,0,0,,Oh, we are bad friends!
+Dialogue: 0,0:00:42.49,0:00:44.89,Default,,0,0,0,,We should never have left\NRobin to do battle alone!
+Dialogue: 0,0:00:46.65,0:00:49.41,Default,,0,0,0,,Yeah, especially since\NS|ade's big doodad was a dud.
+Dialogue: 0,0:00:51.37,0:00:53.37,Default,,0,0,0,,(Raven) 'The chronoton detonator\Nwasn't a dud.'
+Dialogue: 0,0:00:53.73,0:00:56.09,Default,,0,0,0,,It was a decoy to lure\Nus away from Robin
+Dialogue: 0,0:00:56.29,0:00:57.69,Default,,0,0,0,,and we fell for it.
+Dialogue: 0,0:00:57.89,0:00:59.89,Default,,0,0,0,,Uhh! I should've known\Nthat thing was a fake!
+Dialogue: 0,0:01:01.09,0:01:01.89,Default,,0,0,0,,(Starfire) But why?
+Dialogue: 0,0:01:02.09,0:01:04.57,Default,,0,0,0,,Why did Slade\Nwish to separate us from Robin?
+Dialogue: 0,0:01:04.77,0:01:07.37,Default,,0,0,0,,And if the detonator\Nwas a decoy..
+Dialogue: 0,0:01:07.57,0:01:09.41,Default,,0,0,0,,What was Slade's\Nreal plan?
+Dialogue: 0,0:01:09.61,0:01:11.45,Default,,0,0,0,,[beeping]\NTitans, trouble!
+Dialogue: 0,0:01:15.69,0:01:16.41,Default,,0,0,0,,Unh!
+Dialogue: 0,0:01:17.85,0:01:18.93,Default,,0,0,0,,[beeps]
+Dialogue: 0,0:01:19.13,0:01:20.49,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:01:23.37,0:01:24.97,Default,,0,0,0,,He's stolen\Nthe thermal blaster!
+Dialogue: 0,0:01:26.17,0:01:27.65,Default,,0,0,0,,Stop him!
+Dialogue: 0,0:01:28.85,0:01:30.65,Default,,0,0,0,,[gunfire]
+Dialogue: 0,0:01:34.49,0:01:35.33,Default,,0,0,0,,Where'd he go?
+Dialogue: 0,0:01:42.85,0:01:43.89,Default,,0,0,0,,Freeze!
+Dialogue: 0,0:01:48.13,0:01:50.89,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:01:58.93,0:02:00.33,Default,,0,0,0,,That's not Slade.
+Dialogue: 0,0:02:00.53,0:02:02.13,Default,,0,0,0,,- That's..\N- Robin!
+Dialogue: 0,0:02:05.13,0:02:07.85,Default,,0,0,0,,[theme song]
+Dialogue: 0,0:02:08.05,0:02:12.05,Default,,0,0,0,,{\i1}N{\i0} When there's trouble\Nyou know who to call {\i1}N'{\i0}
+Dialogue: 0,0:02:12.25,0:02:13.61,Default,,0,0,0,,{\i1}H'{\i0} Teen Titans {\i1}N'{\i0}
+Dialogue: 0,0:02:13.77,0:02:17.81,Default,,0,0,0,,{\i1}N{\i0} From their tower\Nthey can see it all M'
+Dialogue: 0,0:02:18.01,0:02:19.33,Default,,0,0,0,,{\i1}H'{\i0} Teen Titans {\i1}N'{\i0}
+Dialogue: 0,0:02:19.53,0:02:21.97,Default,,0,0,0,,{\i1}N{\i0} When there's evil\Non the attack {\i1}N'{\i0}
+Dialogue: 0,0:02:22.17,0:02:24.69,Default,,0,0,0,,{\i1}N'{\i0} You can rest knowing\Nthey've got your back N'
+Dialogue: 0,0:02:24.89,0:02:28.89,Default,,0,0,0,,{\i1}N{\i0} 'Cause when the world\Nneeds heroes on patrol {\i1}H'{\i0}
+Dialogue: 0,0:02:29.09,0:02:31.05,Default,,0,0,0,,{\i1}H'{\i0} Teen Titans go H'
+Dialogue: 0,0:02:33.17,0:02:37.37,Default,,0,0,0,,{\i1}N{\i0} With their superpowers\Nthey unite H'
+Dialogue: 0,0:02:37.57,0:02:38.81,Default,,0,0,0,,{\i1}H'{\i0} Teen Titans {\i1}N'{\i0}
+Dialogue: 0,0:02:39.01,0:02:43.05,Default,,0,0,0,,{\i1}N{\i0} Never met a villain\Nthat they liked N'
+Dialogue: 0,0:02:43.25,0:02:44.53,Default,,0,0,0,,{\i1}H'{\i0} Teen Titans {\i1}N'{\i0}
+Dialogue: 0,0:02:44.73,0:02:47.05,Default,,0,0,0,,{\i1}N{\i0} They've got the bad guys\Non the run N'
+Dialogue: 0,0:02:47.25,0:02:49.73,Default,,0,0,0,,{\i1}H'{\i0} They never stop\Ntill the job gets done N'
+Dialogue: 0,0:02:49.93,0:02:54.05,Default,,0,0,0,,{\i1}N{\i0} 'Cause when the world\Nis losing all control N'
+Dialogue: 0,0:02:54.25,0:02:56.33,Default,,0,0,0,,{\i1}H'{\i0} Teen Titans go H'
+Dialogue: 0,0:02:58.17,0:03:00.05,Default,,0,0,0,,{\i1}H' One two three four go! N'{\i0}
+Dialogue: 0,0:03:00.25,0:03:01.21,Default,,0,0,0,,"Teen titans!"
+Dialogue: 0,0:03:07.69,0:03:09.53,Default,,0,0,0,,- Whoa!\N- No way!
+Dialogue: 0,0:03:09.73,0:03:11.33,Default,,0,0,0,,Robin!\NWhy are you..
+Dialogue: 0,0:03:12.69,0:03:13.77,Default,,0,0,0,,Aah!
+Dialogue: 0,0:03:15.85,0:03:18.01,Default,,0,0,0,,- Yo!\N- What is your deal?
+Dialogue: 0,0:03:19.61,0:03:20.85,Default,,0,0,0,,(Slade)\N'Not a word, Robin.'
+Dialogue: 0,0:03:21.05,0:03:23.13,Default,,0,0,0,,'They're not\Nyour friends anymore.
+Dialogue: 0,0:03:26.77,0:03:27.53,Default,,0,0,0,,Aah!
+Dialogue: 0,0:03:27.81,0:03:29.21,Default,,0,0,0,,What are you doing?
+Dialogue: 0,0:03:35.21,0:03:36.77,Default,,0,0,0,,Robin!
+Dialogue: 0,0:03:41.57,0:03:44.49,Default,,0,0,0,,(Slade)\N'Excellent, Robin. I'm pleased.'
+Dialogue: 0,0:03:44.69,0:03:47.61,Default,,0,0,0,,'You're already proving to be\Nthe perfect apprentice.'
+Dialogue: 0,0:03:47.81,0:03:49.73,Default,,0,0,0,,(Robin)\NThis deal can't last forever.
+Dialogue: 0,0:03:49.93,0:03:52.89,Default,,0,0,0,,(Slade)\N'It can, and it will.'
+Dialogue: 0,0:03:54.45,0:03:56.05,Default,,0,0,0,,'The Titans still\Nhave no idea'
+Dialogue: 0,0:03:56.25,0:03:59.09,Default,,0,0,0,,'that my chronoton detonator\Nwas more than a decoy.'
+Dialogue: 0,0:03:59.29,0:04:01.69,Default,,0,0,0,,'Now that my probes\Nare inside their bodies.'
+Dialogue: 0,0:04:01.89,0:04:05.77,Default,,0,0,0,,'They could remain undetected\Nfor years, decades..'
+Dialogue: 0,0:04:06.29,0:04:09.29,Default,,0,0,0,,'...unless, of course\Nyou disobey me..'
+Dialogue: 0,0:04:09.49,0:04:11.69,Default,,0,0,0,,...and I decide\Nto destroy your..
+Dialogue: 0,0:04:11.89,0:04:15.69,Default,,0,0,0,,...former friends\Nwith a push of the button.
+Dialogue: 0,0:04:15.89,0:04:18.65,Default,,0,0,0,,Sooner or later,\Nyou'll let your guard down.
+Dialogue: 0,0:04:18.85,0:04:20.89,Default,,0,0,0,,I will get\Nthat controller
+Dialogue: 0,0:04:21.09,0:04:24.73,Default,,0,0,0,,and the instant they're out\Nof danger, you will pay.
+Dialogue: 0,0:04:24.93,0:04:27.37,Default,,0,0,0,,That sounds like\Na threat, young man.
+Dialogue: 0,0:04:27.57,0:04:30.09,Default,,0,0,0,,Quite a good threat, actually.
+Dialogue: 0,0:04:30.29,0:04:33.01,Default,,0,0,0,,Betrayal,\Ndestruction, revenge.
+Dialogue: 0,0:04:33.21,0:04:35.49,Default,,0,0,0,,We really\Ndo think alike.
+Dialogue: 0,0:04:35.69,0:04:37.93,Default,,0,0,0,,Grr! Aah!
+Dialogue: 0,0:04:38.61,0:04:39.97,Default,,0,0,0,,Aaah!
+Dialogue: 0,0:04:40.37,0:04:43.49,Default,,0,0,0,,I monitored your vital signs\Nduring the mission.
+Dialogue: 0,0:04:43.69,0:04:47.05,Default,,0,0,0,,Elevated heart rate,\Nadrenaline, endorphins.
+Dialogue: 0,0:04:47.33,0:04:49.85,Default,,0,0,0,,'You won't admit it,\Nbut at some level'
+Dialogue: 0,0:04:50.17,0:04:52.77,Default,,0,0,0,,you enjoyed\Nstealing for me.
+Dialogue: 0,0:04:52.97,0:04:55.69,Default,,0,0,0,,It was a thrill,\Nwasn't it?
+Dialogue: 0,0:04:58.93,0:05:01.17,Default,,0,0,0,,You're going\Nto keep stealing, Robin.
+Dialogue: 0,0:05:01.57,0:05:03.89,Default,,0,0,0,,And you're going to keep\Ngetting that thrill.
+Dialogue: 0,0:05:04.09,0:05:08.69,Default,,0,0,0,,And sooner or later,\Nyou will see things my way.
+Dialogue: 0,0:05:09.25,0:05:12.93,Default,,0,0,0,,Who knows? I might even\Nbecome like a father to you.
+Dialogue: 0,0:05:15.89,0:05:17.93,Default,,0,0,0,,I already have a father.
+Dialogue: 0,0:05:23.09,0:05:24.89,Default,,0,0,0,,{\i1}(Beast boy)\NOkay, the way I see it..{\i0}
+Dialogue: 0,0:05:28.77,0:05:31.17,Default,,0,0,0,,...there are only\Ntwo logical explanations.
+Dialogue: 0,0:05:31.37,0:05:35.17,Default,,0,0,0,,One, Robin's been replaced\Nby an evil robot devil.
+Dialogue: 0,0:05:35.37,0:05:39.53,Default,,0,0,0,,Two, he's another innocent\Nvictim of zombie mind control.
+Dialogue: 0,0:05:43.57,0:05:45.97,Default,,0,0,0,,As logical\Nas that sounds..
+Dialogue: 0,0:05:46.17,0:05:49.37,Default,,0,0,0,,...if anything was controlling\Nhis mind I would've sensed it.
+Dialogue: 0,0:05:49.57,0:05:51.65,Default,,0,0,0,,And my scanners confirmed\Nhis biometrics.
+Dialogue: 0,0:05:51.85,0:05:54.77,Default,,0,0,0,,That was the real Robin...\Nour Robin.
+Dialogue: 0,0:05:54.97,0:05:56.77,Default,,0,0,0,,(Starfire)\N'Lies!'
+Dialogue: 0,0:05:56.97,0:05:59.57,Default,,0,0,0,,That was not Robin!\NYour scanners are wrong!
+Dialogue: 0,0:05:59.89,0:06:01.17,Default,,0,0,0,,Robin is our friend\Nand nothing
+Dialogue: 0,0:06:01.37,0:06:03.29,Default,,0,0,0,,could ever\Nmake him betray us.
+Dialogue: 0,0:06:03.65,0:06:04.49,Default,,0,0,0,,Nothing.
+Dialogue: 0,0:06:06.29,0:06:08.85,Default,,0,0,0,,But something did.
+Dialogue: 0,0:06:09.05,0:06:10.29,Default,,0,0,0,,Three words
+Dialogue: 0,0:06:10.49,0:06:12.93,Default,,0,0,0,,disgruntled\Nradioactive clone.
+Dialogue: 0,0:06:13.13,0:06:15.13,Default,,0,0,0,,Ow! Aah!
+Dialogue: 0,0:06:15.33,0:06:16.13,Default,,0,0,0,,[glass shatters]
+Dialogue: 0,0:06:16.33,0:06:17.57,Default,,0,0,0,,No matter what the reason
+Dialogue: 0,0:06:17.77,0:06:19.97,Default,,0,0,0,,no matter how much\Nwe wish it wasn't true.
+Dialogue: 0,0:06:20.17,0:06:23.49,Default,,0,0,0,,Robin's a criminal now, and just\Nlike any other crimina|..
+Dialogue: 0,0:06:23.69,0:06:25.93,Default,,0,0,0,,The teen titans\Nhave to bring him down.
+Dialogue: 0,0:06:27.01,0:06:28.17,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:06:28.37,0:06:30.13,Default,,0,0,0,,[alarm blaring]
+Dialogue: 0,0:06:30.33,0:06:31.77,Default,,0,0,0,,It's him.
+Dialogue: 0,0:06:34.33,0:06:36.61,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:06:41.73,0:06:44.49,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:06:48.69,0:06:50.49,Default,,0,0,0,,(Cyborg) 'You're not walkin'\Nout of here, Robin!'
+Dialogue: 0,0:06:53.17,0:06:55.01,Default,,0,0,0,,Not without a fight.
+Dialogue: 0,0:06:55.21,0:06:57.37,Default,,0,0,0,,- Aah!\N- Titans, go!
+Dialogue: 0,0:07:04.49,0:07:05.73,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:07:16.29,0:07:17.65,Default,,0,0,0,,(Slade)\N'Not so fast, Robin.'
+Dialogue: 0,0:07:17.85,0:07:19.89,Default,,0,0,0,,'You have yet to achieve\Nyour objective.'
+Dialogue: 0,0:07:20.09,0:07:21.45,Default,,0,0,0,,The device was\Ntoo heavily guarded.
+Dialogue: 0,0:07:21.65,0:07:22.65,Default,,0,0,0,,I'll have to\Nsteal it another--
+Dialogue: 0,0:07:22.85,0:07:26.05,Default,,0,0,0,,(Slade)\N'No! Go back.'
+Dialogue: 0,0:07:26.25,0:07:30.37,Default,,0,0,0,,'Unless you want me to destroy\Nthem, go back and fight.'
+Dialogue: 0,0:07:30.57,0:07:32.65,Default,,0,0,0,,(Cybfirg)\NRobin!
+Dialogue: 0,0:07:32.85,0:07:34.69,Default,,0,0,0,,Look, I don't know\Nwhat's goin' on..
+Dialogue: 0,0:07:34.89,0:07:36.01,Default,,0,0,0,,...but we don't wanna fight.
+Dialogue: 0,0:07:36.21,0:07:37.25,Default,,0,0,0,,We just wanna talk.
+Dialogue: 0,0:07:39.17,0:07:41.05,Default,,0,0,0,,Guess there's nothin'\Nto talk about.
+Dialogue: 0,0:07:42.33,0:07:45.09,Default,,0,0,0,,[growls]
+Dialogue: 0,0:07:55.37,0:07:56.29,Default,,0,0,0,,P|ease..
+Dialogue: 0,0:08:03.21,0:08:05.33,Default,,0,0,0,,Grr! Don't make me..
+Dialogue: 0,0:08:06.37,0:08:07.49,Default,,0,0,0,,Grr!
+Dialogue: 0,0:08:09.85,0:08:11.13,Default,,0,0,0,,- Hahh!\N- Grr!
+Dialogue: 0,0:08:11.33,0:08:13.61,Default,,0,0,0,,[hissing]
+Dialogue: 0,0:08:13.77,0:08:14.85,Default,,0,0,0,,Aah!
+Dialogue: 0,0:08:17.61,0:08:19.21,Default,,0,0,0,,Dude! Are you okay?
+Dialogue: 0,0:08:19.41,0:08:20.53,Default,,0,0,0,,Aah!
+Dialogue: 0,0:08:22.09,0:08:23.61,Default,,0,0,0,,(Slade)\N'Fight to win, Robin.'
+Dialogue: 0,0:08:23.81,0:08:25.97,Default,,0,0,0,,'Use the thermal blaster.'
+Dialogue: 0,0:08:26.37,0:08:28.89,Default,,0,0,0,,{\i1}Azara th Metrion Zinthos!{\i0}
+Dialogue: 0,0:08:32.33,0:08:35.05,Default,,0,0,0,,Uhh! l...can't...see!
+Dialogue: 0,0:08:35.25,0:08:36.45,Default,,0,0,0,,No!
+Dialogue: 0,0:08:36.65,0:08:38.21,Default,,0,0,0,,Come on, man,\Ndon't make me do this!
+Dialogue: 0,0:08:38.41,0:08:39.81,Default,,0,0,0,,I don't wanna do this!
+Dialogue: 0,0:08:45.77,0:08:50.05,Default,,0,0,0,,Stop! Do not move.
+Dialogue: 0,0:08:50.25,0:08:51.97,Default,,0,0,0,,(Slade) 'I thought I told you\Nto use
+Dialogue: 0,0:08:52.17,0:08:53.25,Default,,0,0,0,,that blaster.'
+Dialogue: 0,0:08:53.73,0:08:55.57,Default,,0,0,0,,'Attack! Now!'
+Dialogue: 0,0:09:04.97,0:09:07.69,Default,,0,0,0,,Robin, you are my\Nbest friend.
+Dialogue: 0,0:09:07.89,0:09:10.73,Default,,0,0,0,,I cannot be in a world\Nwhere we must fight.
+Dialogue: 0,0:09:10.93,0:09:13.49,Default,,0,0,0,,If you are truly evil,\Nthen go ahead.
+Dialogue: 0,0:09:13.69,0:09:15.33,Default,,0,0,0,,Do what you must.
+Dialogue: 0,0:09:17.29,0:09:18.33,Default,,0,0,0,,Starfire, no! |..
+Dialogue: 0,0:09:18.53,0:09:19.73,Default,,0,0,0,,[electronic squeal]\NOw! Ohh!
+Dialogue: 0,0:09:19.93,0:09:22.33,Default,,0,0,0,,(Slade)\N'Robin! I gave you an order.'
+Dialogue: 0,0:09:22.53,0:09:25.25,Default,,0,0,0,,If you won't attack,\Nmy probes will.
+Dialogue: 0,0:09:25.45,0:09:26.49,Default,,0,0,0,,[beeping]
+Dialogue: 0,0:09:39.89,0:09:42.65,Default,,0,0,0,,[groans]
+Dialogue: 0,0:09:46.97,0:09:48.01,Default,,0,0,0,,Starfire!
+Dialogue: 0,0:09:48.17,0:09:50.93,Default,,0,0,0,,[all groaning]
+Dialogue: 0,0:09:55.09,0:09:57.05,Default,,0,0,0,,Stop!\NPlease, stop!
+Dialogue: 0,0:09:57.25,0:09:58.57,Default,,0,0,0,,(Slade)\N'Attack, Robin.'
+Dialogue: 0,0:09:58.77,0:10:00.41,Default,,0,0,0,,'It's the only way\Nto save them.'
+Dialogue: 0,0:10:00.61,0:10:03.37,Default,,0,0,0,,'Attack with everything\Nyou've got!'
+Dialogue: 0,0:10:04.81,0:10:08.17,Default,,0,0,0,,- Robin!\N- I'm sorry.
+Dialogue: 0,0:10:12.73,0:10:14.53,Default,,0,0,0,,That's my boy.
+Dialogue: 0,0:10:16.93,0:10:19.93,Default,,0,0,0,,Ohh! Huh?
+Dialogue: 0,0:10:22.97,0:10:24.57,Default,,0,0,0,,Okay, weirdness.
+Dialogue: 0,0:10:24.77,0:10:26.29,Default,,0,0,0,,- What just--\N- Aah!
+Dialogue: 0,0:10:30.41,0:10:31.17,Default,,0,0,0,,Aah!
+Dialogue: 0,0:10:34.29,0:10:35.13,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:10:38.49,0:10:39.41,Default,,0,0,0,,[monkey screeching]
+Dialogue: 0,0:10:45.81,0:10:46.93,Default,,0,0,0,,Grr!
+Dialogue: 0,0:10:54.21,0:10:57.33,Default,,0,0,0,,[eXplosions]
+Dialogue: 0,0:10:57.53,0:10:58.73,Default,,0,0,0,,Titans, move!
+Dialogue: 0,0:11:07.29,0:11:08.33,Default,,0,0,0,,He's gone.
+Dialogue: 0,0:11:08.53,0:11:09.77,Default,,0,0,0,,Everybody okay?
+Dialogue: 0,0:11:09.97,0:11:12.97,Default,,0,0,0,,Uh...l know where Robin\Npicked up that heat ray
+Dialogue: 0,0:11:13.17,0:11:16.17,Default,,0,0,0,,but where did he learn that\Nlittle glowy, hurty trick?
+Dialogue: 0,0:11:16.37,0:11:18.65,Default,,0,0,0,,(Starfire) 'I do not think\Nthat was Robin.'
+Dialogue: 0,0:11:18.85,0:11:21.81,Default,,0,0,0,,Perhaps it is Slade\Nwho has learned a new trick.
+Dialogue: 0,0:11:27.13,0:11:29.53,Default,,0,0,0,,[tape rewinding]
+Dialogue: 0,0:11:36.45,0:11:37.77,Default,,0,0,0,,(Slade)\N'Thri||ing.'
+Dialogue: 0,0:11:46.01,0:11:49.41,Default,,0,0,0,,My apprentice is progressing\Neven faster than I had hoped.
+Dialogue: 0,0:11:49.61,0:11:53.21,Default,,0,0,0,,All he needed was\Na |itt|e...motivation.
+Dialogue: 0,0:11:53.45,0:11:55.57,Default,,0,0,0,,Motivate this!
+Dialogue: 0,0:11:58.97,0:12:01.05,Default,,0,0,0,,Motivate this! Hyah!
+Dialogue: 0,0:12:01.25,0:12:03.01,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:12:09.09,0:12:10.61,Default,,0,0,0,,Robin..
+Dialogue: 0,0:12:10.81,0:12:14.05,Default,,0,0,0,,That was vicious,\Ndishonorable, and ruthless.
+Dialogue: 0,0:12:14.25,0:12:15.69,Default,,0,0,0,,Excellent work.
+Dialogue: 0,0:12:15.89,0:12:18.05,Default,,0,0,0,,You're becoming more\Nlike me every second.
+Dialogue: 0,0:12:19.97,0:12:22.73,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:12:29.85,0:12:31.25,Default,,0,0,0,,Think I found\Nsomething.
+Dialogue: 0,0:12:31.45,0:12:32.81,Default,,0,0,0,,The enhanced sensors are\Npicking up
+Dialogue: 0,0:12:32.97,0:12:34.97,Default,,0,0,0,,radio interference\Non the nanoscopic scale.
+Dialogue: 0,0:12:39.45,0:12:40.69,Default,,0,0,0,,Whoa.
+Dialogue: 0,0:12:42.49,0:12:46.57,Default,,0,0,0,,Those things are\Ninside me? Eww!
+Dialogue: 0,0:12:46.77,0:12:48.37,Default,,0,0,0,,They're inside\Nall of us.
+Dialogue: 0,0:12:48.57,0:12:49.77,Default,,0,0,0,,Billions of 'em!
+Dialogue: 0,0:12:49.97,0:12:51.65,Default,,0,0,0,,With such technology\Nat his command
+Dialogue: 0,0:12:51.85,0:12:54.37,Default,,0,0,0,,Slade can destroy us\Nwhenever he wants.
+Dialogue: 0,0:12:54.57,0:12:57.21,Default,,0,0,0,,Unless Robin does\Nwhatever he says.
+Dialogue: 0,0:12:57.41,0:13:00.41,Default,,0,0,0,,And you guys thought\Nmy zombie idea was crazy.
+Dialogue: 0,0:13:00.73,0:13:02.37,Default,,0,0,0,,Aah!
+Dialogue: 0,0:13:07.13,0:13:09.17,Default,,0,0,0,,Aah! Unh!
+Dialogue: 0,0:13:16.01,0:13:17.57,Default,,0,0,0,,{\i1}[steam hisses]{\i0}
+Dialogue: 0,0:13:27.61,0:13:31.69,Default,,0,0,0,,Good, Robin. You're doing\Nmuch better than last time.
+Dialogue: 0,0:13:31.89,0:13:33.45,Default,,0,0,0,,A few more years\Nof training
+Dialogue: 0,0:13:33.65,0:13:35.49,Default,,0,0,0,,and you might actually\Npose a threat.
+Dialogue: 0,0:13:46.01,0:13:47.81,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:13:52.61,0:13:54.05,Default,,0,0,0,,Unh!
+Dialogue: 0,0:14:10.69,0:14:12.97,Default,,0,0,0,,Aah! Unh!
+Dialogue: 0,0:14:15.21,0:14:16.65,Default,,0,0,0,,Aah!
+Dialogue: 0,0:14:21.17,0:14:22.33,Default,,0,0,0,,[knuckles crack]
+Dialogue: 0,0:14:26.53,0:14:27.53,Default,,0,0,0,,Aah!
+Dialogue: 0,0:14:35.13,0:14:37.05,Default,,0,0,0,,You're going to wish\Nyou hadn't done that.
+Dialogue: 0,0:14:38.53,0:14:40.57,Default,,0,0,0,,I only wish\NI'd done it sooner.
+Dialogue: 0,0:14:44.93,0:14:46.49,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:14:58.09,0:14:59.89,Default,,0,0,0,,I have much\Nto teach you
+Dialogue: 0,0:15:00.25,0:15:02.89,Default,,0,0,0,,but the first thing you need\Nto learn is gratitude.
+Dialogue: 0,0:15:09.73,0:15:11.37,Default,,0,0,0,,Rrrah!
+Dialogue: 0,0:15:14.73,0:15:16.13,Default,,0,0,0,,'I made you my apprentice.'
+Dialogue: 0,0:15:16.33,0:15:19.13,Default,,0,0,0,,All my knowledge,\Nall my power, all for you.
+Dialogue: 0,0:15:19.33,0:15:20.77,Default,,0,0,0,,But the only thing\Nyou care about
+Dialogue: 0,0:15:20.97,0:15:23.53,Default,,0,0,0,,is your worthless...\N|itt|e...friends!
+Dialogue: 0,0:15:26.73,0:15:28.17,Default,,0,0,0,,[panting]
+Dialogue: 0,0:15:28.37,0:15:30.13,Default,,0,0,0,,If the Titans\Nare so distracting
+Dialogue: 0,0:15:30.33,0:15:32.57,Default,,0,0,0,,maybe I should just\Nget rid of them.
+Dialogue: 0,0:15:34.13,0:15:37.49,Default,,0,0,0,,Don't. I'll do\Nwhatever you say.
+Dialogue: 0,0:15:37.69,0:15:43.61,Default,,0,0,0,,Good boy, and from now on,\NI'd like you to call me master.
+Dialogue: 0,0:15:43.81,0:15:44.89,Default,,0,0,0,,Unh!
+Dialogue: 0,0:15:48.73,0:15:51.33,Default,,0,0,0,,Leave...him...a|one!
+Dialogue: 0,0:15:52.93,0:15:55.29,Default,,0,0,0,,Robin...attack!
+Dialogue: 0,0:15:55.49,0:15:56.93,Default,,0,0,0,,Get out of here! Go!
+Dialogue: 0,0:15:57.13,0:15:58.25,Default,,0,0,0,,You don't know what\Nthose beams did to--
+Dialogue: 0,0:15:58.45,0:15:59.81,Default,,0,0,0,,- Dude..\N- We know.
+Dialogue: 0,0:16:00.01,0:16:02.37,Default,,0,0,0,,- And we don't care.\N- We are your friends, Robin.
+Dialogue: 0,0:16:02.57,0:16:04.25,Default,,0,0,0,,We are not leaving without you.
+Dialogue: 0,0:16:05.61,0:16:07.89,Default,,0,0,0,,How very touching.
+Dialogue: 0,0:16:08.09,0:16:10.57,Default,,0,0,0,,But Robin doesn't\Nneed any friends.
+Dialogue: 0,0:16:10.77,0:16:12.85,Default,,0,0,0,,[electricity crackling]
+Dialogue: 0,0:16:14.97,0:16:16.01,Default,,0,0,0,,Aah!
+Dialogue: 0,0:16:16.21,0:16:18.57,Default,,0,0,0,,Oh...ooh!
+Dialogue: 0,0:16:20.89,0:16:23.45,Default,,0,0,0,,[all groaning]
+Dialogue: 0,0:16:23.65,0:16:26.09,Default,,0,0,0,,This is the price for your\Ndisobedience, Robin.
+Dialogue: 0,0:16:26.29,0:16:29.73,Default,,0,0,0,,Now do\Nas I command, attack!
+Dialogue: 0,0:16:29.93,0:16:32.17,Default,,0,0,0,,Ooh.0oh.
+Dialogue: 0,0:16:35.61,0:16:38.73,Default,,0,0,0,,- No.\N- Robin!
+Dialogue: 0,0:16:39.77,0:16:40.89,Default,,0,0,0,,Rrrah!
+Dialogue: 0,0:16:41.61,0:16:43.21,Default,,0,0,0,,Uhh!
+Dialogue: 0,0:16:43.41,0:16:45.65,Default,,0,0,0,,[groans]
+Dialogue: 0,0:16:47.77,0:16:50.05,Default,,0,0,0,,Aah! Uhh! Aah!
+Dialogue: 0,0:16:55.05,0:16:57.01,Default,,0,0,0,,Aah! Uhh! Aah!
+Dialogue: 0,0:16:57.21,0:16:59.57,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:17:04.93,0:17:06.69,Default,,0,0,0,,[pained groan]
+Dialogue: 0,0:17:09.01,0:17:11.37,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:17:16.53,0:17:18.17,Default,,0,0,0,,New deal, Slade.
+Dialogue: 0,0:17:18.37,0:17:21.57,Default,,0,0,0,,If I lose my friends,\Nyou lose your apprentice.
+Dialogue: 0,0:17:23.53,0:17:27.05,Default,,0,0,0,,And I know\Nhow you hate to lose.
+Dialogue: 0,0:17:27.25,0:17:29.01,Default,,0,0,0,,[pained groans]
+Dialogue: 0,0:17:30.33,0:17:33.65,Default,,0,0,0,,Unh! Unh! Unh!
+Dialogue: 0,0:17:38.81,0:17:40.21,Default,,0,0,0,,Grr!
+Dialogue: 0,0:17:47.69,0:17:49.77,Default,,0,0,0,,Titans, go!
+Dialogue: 0,0:17:51.45,0:17:52.69,Default,,0,0,0,,Aah!
+Dialogue: 0,0:17:54.61,0:17:55.69,Default,,0,0,0,,Aah!
+Dialogue: 0,0:18:00.61,0:18:02.17,Default,,0,0,0,,Hvah!
+Dialogue: 0,0:18:11.21,0:18:13.57,Default,,0,0,0,,[flips switch]\NAnother day, Robin!
+Dialogue: 0,0:18:13.77,0:18:15.77,Default,,0,0,0,,[beeping]
+Dialogue: 0,0:18:15.97,0:18:17.17,Default,,0,0,0,,Another day.
+Dialogue: 0,0:18:17.37,0:18:19.13,Default,,0,0,0,,[power surge]
+Dialogue: 0,0:18:20.13,0:18:22.17,Default,,0,0,0,,[rumbling]
+Dialogue: 0,0:18:27.97,0:18:30.73,Default,,0,0,0,,[eXplosions]
+Dialogue: 0,0:18:44.01,0:18:45.33,Default,,0,0,0,,Let's go home.
+Dialogue: 0,0:18:52.41,0:18:53.81,Default,,0,0,0,,[beeping]
+Dialogue: 0,0:18:55.37,0:18:56.61,Default,,0,0,0,,Look, I'm back.
+Dialogue: 0,0:18:56.81,0:18:58.01,Default,,0,0,0,,(CYbQFQ)\NThat's it, y'all.
+Dialogue: 0,0:18:58.21,0:19:00.69,Default,,0,0,0,,The teen titans are officially\Nprobe-free.
+Dialogue: 0,0:19:00.89,0:19:02.41,Default,,0,0,0,,Yeah, ha!
+Dialogue: 0,0:19:02.61,0:19:05.69,Default,,0,0,0,,Go, Beast Boy. You're\Nprobe-less. No probes now.
+Dialogue: 0,0:19:05.89,0:19:09.89,Default,,0,0,0,,Go, Beast Boy. Go, Beast Boy.\NGet funky. Unh, yeah.
+Dialogue: 0,0:19:10.09,0:19:11.09,Default,,0,0,0,,Unh. That's right.
+Dialogue: 0,0:19:11.29,0:19:13.53,Default,,0,0,0,,Um, I know this\Nisn't my style
+Dialogue: 0,0:19:13.73,0:19:16.53,Default,,0,0,0,,but we just\Nkicked Slade's butt.
+Dialogue: 0,0:19:16.73,0:19:19.13,Default,,0,0,0,,Shouldn't we celebrate\Nor something?
+Dialogue: 0,0:19:20.61,0:19:21.69,Default,,0,0,0,,(Beast boy)\NYeah!
+Dialogue: 0,0:19:21.89,0:19:23.45,Default,,0,0,0,,- All-you-can-eat..\N- Free-form..
+Dialogue: 0,0:19:23.65,0:19:25.49,Default,,0,0,0,,- (both)\N- ...breakfast explosion!
+Dialogue: 0,0:19:25.69,0:19:26.77,Default,,0,0,0,,Sorry I asked.
+Dialogue: 0,0:19:26.97,0:19:28.49,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:19:28.69,0:19:31.05,Default,,0,0,0,,[snortin9]
+Dialogue: 0,0:19:31.25,0:19:32.65,Default,,0,0,0,,Everything okay?
+Dialogue: 0,0:19:32.85,0:19:34.61,Default,,0,0,0,,I am sorry.
+Dialogue: 0,0:19:34.81,0:19:36.65,Default,,0,0,0,,You're sorry?\NFor what?
+Dialogue: 0,0:19:36.85,0:19:38.69,Default,,0,0,0,,When things were bad,\Nthere was a moment
+Dialogue: 0,0:19:38.89,0:19:41.25,Default,,0,0,0,,where I truly believed\Nthat you were..
+Dialogue: 0,0:19:41.45,0:19:42.73,Default,,0,0,0,,...|ike Slade.
+Dialogue: 0,0:19:42.93,0:19:46.89,Default,,0,0,0,,I doubted you,\Nand for that I am sorry.
+Dialogue: 0,0:19:47.09,0:19:48.97,Default,,0,0,0,,I doubted myself, Star.
+Dialogue: 0,0:19:49.17,0:19:51.77,Default,,0,0,0,,Focused, serious,\Ndetermined..
+Dialogue: 0,0:19:51.97,0:19:53.57,Default,,0,0,0,,As much as I hate\Nto admit it
+Dialogue: 0,0:19:53.77,0:19:55.57,Default,,0,0,0,,he and I are\Nkind of alike.
+Dialogue: 0,0:19:55.77,0:19:56.89,Default,,0,0,0,,But there's\None big difference
+Dialogue: 0,0:19:57.09,0:19:59.17,Default,,0,0,0,,between me and Slade..
+Dialogue: 0,0:19:59.69,0:20:01.21,Default,,0,0,0,,...he doesn't have\Nany friends.
+Dialogue: 0,0:20:04.41,0:20:06.09,Default,,0,0,0,,Who wants tofu waffles?
+Dialogue: 0,0:20:06.29,0:20:07.65,Default,,0,0,0,,Man, nobody wants\Ntofu waffles.
+Dialogue: 0,0:20:07.85,0:20:09.65,Default,,0,0,0,,I do. Pass me\Nthe soy milk.
+Dialogue: 0,0:20:09.85,0:20:11.21,Default,,0,0,0,,(Cyborg) 'I'm telling you, you're not\Ngetting near the soy milk.'
+Dialogue: 0,0:20:11.41,0:20:12.81,Default,,0,0,0,,(Beast boy)\N'Man, pass me the soy milk!'
+Dialogue: 0,0:20:13.01,0:20:14.57,Default,,0,0,0,,(Cyborg) 'ls there any meat\Nin the tofu?'
+Dialogue: 0,0:20:14.77,0:20:15.93,Default,,0,0,0,,(Beast boy) 'No, there's no meat\Nin the tofu. It's tofu!'
+Dialogue: 0,0:20:16.13,0:20:17.33,Default,,0,0,0,,(Cybvrg)\N'Nobody wants it.'
+Dialogue: 0,0:20:20.21,0:20:23.37,Default,,0,0,0,,[theme music]
+Dialogue: 0,0:20:29.89,0:20:31.17,Default,,0,0,0,,{\i1}N'{\i0} T-E-E-N N"
+Dialogue: 0,0:20:31.37,0:20:32.53,Default,,0,0,0,,{\i1}N'{\i0} T-I-T-A-N-S N'
+Dialogue: 0,0:20:32.73,0:20:34.21,Default,,0,0,0,,{\i1}H'{\i0} Teen Titans {\i1}N'{\i0}
+Dialogue: 0,0:20:34.41,0:20:35.29,Default,,0,0,0,,{\i1}H' Let's go! H'{\i0}
+Dialogue: 0,0:20:35.49,0:20:36.77,Default,,0,0,0,,{\i1}N'{\i0} T-E-E-N N"
+Dialogue: 0,0:20:36.97,0:20:38.21,Default,,0,0,0,,{\i1}N'{\i0} T-I-T-A-N-S N'
+Dialogue: 0,0:20:38.41,0:20:39.53,Default,,0,0,0,,{\i1}H'{\i0} Teen Titans {\i1}N'{\i0}
+Dialogue: 0,0:20:39.73,0:20:40.89,Default,,0,0,0,,{\i1}H' Let's go! H'{\i0}
+Dialogue: 0,0:20:41.09,0:20:42.25,Default,,0,0,0,,{\i1}N'{\i0} T-E-E-N N"
+Dialogue: 0,0:20:42.45,0:20:43.73,Default,,0,0,0,,{\i1}N'{\i0} T-I-T-A-N-S N'
+Dialogue: 0,0:20:43.93,0:20:45.49,Default,,0,0,0,,{\i1}H'{\i0} Teen Titans {\i1}N'{\i0}
+Dialogue: 0,0:20:45.69,0:20:46.81,Default,,0,0,0,,{\i1}N'{\i0} Let's go! NH
